@@ -1,0 +1,3 @@
+/home/ZhouXiaying/123/build/CMakeFiles/rebuild_cache.dir
+/home/ZhouXiaying/123/build/CMakeFiles/edit_cache.dir
+/home/ZhouXiaying/123/build/CMakeFiles/cpp_demo.dir

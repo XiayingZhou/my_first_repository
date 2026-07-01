@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/ZhouXiaying/123/build",
+  "command": "/usr/bin/c++    -g   -std=gnu++17 -o CMakeFiles/cpp_demo.dir/main.cpp.o -c /home/ZhouXiaying/123/main.cpp",
+  "file": "/home/ZhouXiaying/123/main.cpp"
+}
+]
